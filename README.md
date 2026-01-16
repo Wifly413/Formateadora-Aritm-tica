@@ -1,2 +1,2 @@
-# Formateadora-Aritm-tica
+# Formateadora-Aritmetica
 Mini Proyecto de formateadora
